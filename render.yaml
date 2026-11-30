@@ -2,7 +2,7 @@ services:
   - type: web
     name: nullmesh-defense-v2
     runtime: node
-    plan: starter
+    plan: free
     region: oregon
     buildCommand: npm install && npm run build
     startCommand: npx next start -H 0.0.0.0 -p $PORT
